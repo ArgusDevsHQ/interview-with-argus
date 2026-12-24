@@ -1,0 +1,28 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+*.prof
+*.pstats
+.coverage
+coverage/
+
+# Frontend
+web/node_modules/
+web/.next/
+web/out/
+web/.env*.local
+web/next-env.d.ts
+*.tsbuildinfo
+
+# General
+.env
+.env.*
+.DS_Store
+
+# Public candidate starter repository. Keep interviewer materials local.
+authoring/
