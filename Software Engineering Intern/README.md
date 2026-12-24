@@ -1,8 +1,8 @@
 # Software Engineering Intern take-home: Retirement What-If Explorer
 
 At Argus, we build interactive financial tools where responsiveness and numerical
-trust both matter. Fast interfaces are useless if the numbers silently drift,
-and exact models are painful to use if every interaction stalls.
+trust both matter. Fast interfaces are useless if _the numbers silently drift,
+and exact models are painful to use if every interaction stalls_.
 
 This repository contains a starter **Retirement What-If Explorer**: a Python
 (FastAPI) simulation engine and a minimal Next.js (React + TypeScript +
@@ -10,8 +10,8 @@ Tailwind CSS) frontend shell.
 
 A household enters their baseline retirement plan (starting balances across
 cash, bonds, and equities; annual spending; inflation; target asset weights;
-and horizon) and explores **120 what-if adjustments** — spending changes,
-allocation shifts, and equity glidepaths — evaluated across **2,000 Monte Carlo
+and horizon) and explores **120 what-if adjustments** (spending changes,
+allocation shifts, and equity glidepaths) evaluated across **2,000 Monte Carlo
 return paths** to see which options meet their retirement success target and how
 each option compares to their current plan.
 
@@ -21,9 +21,9 @@ Right now, the starter app only exposes a bare "Run What-If Exploration" button
 that dumps the top 15 rows, and clicking it takes roughly **20–30 seconds**
 before anything renders.
 
-We want an interactive What-If Explorer that actually feels immediate to use —
+We want an interactive What-If Explorer that actually feels immediate to use:
 adjusting baseline assumptions, filtering or comparing options, and inspecting
-individual what-ifs — **without changing the answers**.
+individual what-ifs **without changing the answers**.
 
 ## Your task
 
@@ -55,9 +55,9 @@ individual what-ifs — **without changing the answers**.
    reference outputs across all 120 options and edge cases.
 3. **Document your evidence and trade-offs** in `FINDINGS.md`.
 
-Prioritize a cohesive, fast, verified product experience — thoughtful visual
+Prioritize a cohesive, fast, verified product experience (think: thoughtful visual
 hierarchy, intuitive interactive affordances, snappy uncached recalculation,
-and solid correctness proof — rather than unrelated infrastructure (no
+and solid correctness proof) rather than unrelated infrastructure (no
 authentication, database, or deployment setup needed).
 
 ## Setup
