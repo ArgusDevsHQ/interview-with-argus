@@ -1,7 +1,7 @@
 [project]
 name = "retirement-what-if-explorer"
 version = "0.1.0"
-description = "Starter backend and simulation engine for the Argus Software Engineering Intern exercise"
+description = "Starter backend and simulation engine for the Argus Software Engineer exercise"
 requires-python = ">=3.11"
 dependencies = [
   "fastapi>=0.115,<1",

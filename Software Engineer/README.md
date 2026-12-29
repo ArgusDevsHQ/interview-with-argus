@@ -1,4 +1,4 @@
-# Software Engineering Intern take-home: Retirement What-If Explorer
+# Software Engineer take-home: Retirement What-If Explorer
 
 At Argus, we build interactive financial tools where responsiveness and numerical
 trust both matter. Fast interfaces are useless if _the numbers silently drift,
@@ -64,7 +64,7 @@ authentication, database, or deployment setup needed).
 
 Requires Python 3.11+ with [`uv`](https://docs.astral.sh/uv/) and Node.js 20+
 with [`pnpm`](https://pnpm.io/) (`corepack enable` if `pnpm` is not installed
-globally). Run the commands below from `Software Engineering Intern/`.
+globally). Run the commands below from `Software Engineer/`.
 
 ### Backend (`backend/`)
 
