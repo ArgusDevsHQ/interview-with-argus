@@ -5,7 +5,7 @@ to understand your engineering judgment and how we would work together.
 
 ## Current roles
 
-- [Software Engineering Intern](<Software Engineering Intern/README.md>)
+- [Software Engineer](<Software Engineer/README.md>)
 
 Start with your role's README. It defines the task, setup, time budget,
 deliverables, and submission instructions. Historical exercises in `archive/`
